@@ -1,0 +1,11 @@
+{
+  "sources": [
+    { "name": "人民网健康",        "url": "http://www.people.com.cn/rss/health.xml",                                "lang": "zh", "max_items": 20 },
+    { "name": "ScienceDaily 营养", "url": "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml",        "lang": "en", "max_items": 15 },
+    { "name": "ScienceDaily 健身", "url": "https://www.sciencedaily.com/rss/health_medicine/fitness.xml",          "lang": "en", "max_items": 15 },
+    { "name": "ScienceDaily 减重", "url": "https://www.sciencedaily.com/rss/health_medicine/diet_and_weight_loss.xml", "lang": "en", "max_items": 15 },
+    { "name": "BBC 健康",          "url": "http://feeds.bbci.co.uk/news/health/rss.xml",                            "lang": "en", "max_items": 20 },
+    { "name": "纽约时报 Well",     "url": "https://rss.nytimes.com/services/xml/rss/nyt/Well.xml",                  "lang": "en", "max_items": 15 },
+    { "name": "卫报身心健康",      "url": "https://www.theguardian.com/lifeandstyle/health-and-wellbeing/rss",      "lang": "en", "max_items": 15 }
+  ]
+}
